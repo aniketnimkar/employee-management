@@ -5,3 +5,4 @@
   Department: QA
   Address: Delhi
   Salary: 50000
+  Native place: Pune

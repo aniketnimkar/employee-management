@@ -4,3 +4,4 @@
   Employee Name: John
   Department: QA
   Address: Delhi
+  Salary: 50000
